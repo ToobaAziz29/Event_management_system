@@ -1,0 +1,235 @@
+/* 🌌 Background gradient */
+body {
+  background: linear-gradient(135deg, #0f0f0f 0%, #1a237e 50%, #6a1b9a 100%);
+  color: #f0f0f0;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* 🌟 Centered heading */
+.page-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px rgba(106, 27, 154, 0.6), 0 0 15px rgba(26, 35, 126, 0.4);
+  margin-top: 30px;
+}
+
+/* 🧊 Card styling */
+.event-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 80%;
+  backdrop-filter: blur(10px);
+  color: #fff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(106, 27, 154, 0.4);
+}
+
+/* 🌟 Register button style */
+.register-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff4081, #6a1b9a); /* pink-purple gradient */
+  color: #fff;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(106, 27, 154, 0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.register-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(106, 27, 154, 0.8);
+}
+
+
+/* ✨ Extra polish */
+a {
+  color: #bb86fc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+.create-event-card {
+    width: 600px;          /* wider card */
+    max-width: 90%;        /* responsive on small screens */
+    padding: 40px 30px;    /* more spacious */
+    margin: 30px auto;     /* center on page */
+}
+
+.create-event-card input,
+.create-event-card textarea {
+    width: 100%;           /* full width */
+    padding: 10px;         /* inner spacing */
+    margin-bottom: 15px;   /* spacing between fields */
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.05);
+    color: #fff;
+}
+/* Navigation bar styling */
+.main-nav a {
+    color: #fff;                  /* white text */
+    text-decoration: none;        /* remove underline */
+    padding: 10px 20px;           /* spacing around each link */
+    border-radius: 8px;           /* rounded edges for hover */
+    transition: background 0.3s;  /* smooth hover effect */
+    font-weight: 600;             /* make text bold */
+}
+
+/* Hover effect for nav links */
+.main-nav a:hover {
+    background: linear-gradient(90deg, #1a237e, #6a1b9a);
+    color: #fff;                  /* keep text white */
+}
+
+/* Optional: active page highlight */
+.main-nav a.active {
+    background: linear-gradient(90deg, #0f0f0f, #1a237e);
+    color: #fff;
+}
+
+.site-header {
+    padding: 15px 0; /* vertical padding top and bottom */
+    background: linear-gradient(135deg, #000000, #1a237e, #6a1b9a); /* optional gradient */
+}
+
+/* Space between navigation and page content */
+.page-container {
+    padding-top: 30px;   /* moves content below the nav */
+    padding-left: 15px;  /* optional: small side padding */
+    padding-right: 15px; /* optional: small side padding */
+}
+/* Footer styling */
+.site-footer {
+    text-align: center;           /* centers the text */
+    padding: 15px 0;              /* space above and below */
+    background: rgba(0,0,0,0.5); /* optional: semi-transparent background */
+    color: #fff;                  /* white text */
+    font-size: 0.9rem;            /* slightly smaller font */
+}
+
+.admin-table-container {
+    width: 90%;
+    margin: 40px auto; /* center and add space around */
+    overflow-x: auto;  /* horizontal scroll if table is too wide */
+    padding: 20px;
+    background: rgba(0,0,0,0.3); /* slight dark background */
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+}
+.admin-table {
+    width: 100%;
+    border-collapse: separate; /* separate borders for spacing */
+    border-spacing: 0 12px;   /* vertical spacing between rows */
+    font-size: 1rem;
+    color: #fff;
+}
+
+.admin-table th, .admin-table td {
+    padding: 14px 20px; /* more padding for comfort */
+    text-align: center;
+    border-radius: 12px;
+}
+
+.admin-table th {
+    background: rgba(26, 35, 126, 0.8); /* dark blue header */
+    font-weight: 600;
+}
+
+.admin-table td {
+    background: rgba(0,0,0,0.5); /* slightly transparent cells */
+}
+
+.edit-btn {
+    background: linear-gradient(135deg, #4caf50, #81c784);
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.delete-btn {
+    background: linear-gradient(135deg, #f44336, #e57373);
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+}
+.admin-table tr:hover td {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(106, 27, 154, 0.4);
+    transition: all 0.2s ease;
+}
+/* 🌌 Admin Registrations Table Styling */
+.table-container {
+    overflow-x: auto;  /* horizontal scroll for small screens */
+    margin: 20px auto;
+    width: 90%;
+}
+
+.registrations-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.registrations-table th, 
+.registrations-table td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.registrations-table th {
+    background: linear-gradient(135deg, #1a237e, #6a1b9a);
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.registrations-table tr {
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    transition: background 0.3s;
+}
+
+.registrations-table tr:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.delete-btn {
+    display: inline-block;
+    padding: 6px 12px;
+    background: linear-gradient(135deg, #ff4081, #6a1b9a);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.delete-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 6px 18px rgba(106, 27, 154, 0.6);
+}
